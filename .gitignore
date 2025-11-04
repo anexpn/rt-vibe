@@ -1,0 +1,44 @@
+# Direnv
+.direnv/
+.envrc.local
+
+# Cabal
+dist/
+dist-newstyle/
+cabal.project.local
+cabal.project.local~
+.ghc.environment.*
+
+# Stack
+.stack-work/
+
+# Haskell
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+*.prof
+*.aux
+*.hp
+*.chi
+*.chs.h
+.virtualenv
+.hsenv
+.hpc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output
+*.ppm
+*.png
+*.jpg
+renders/
